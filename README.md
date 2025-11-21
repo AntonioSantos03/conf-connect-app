@@ -1,6 +1,3 @@
-# conf-connect-app
-ConfConnect is a mobile application developed to improve the conference experience for attendees by providing detailed information on presented articles, including titles, authors, descriptions, and schedules.
-
 # ConfConnect
 
 **ConfConnect** is a mobile application designed to enhance the conference experience for attendees by providing them with detailed information about the articles presented. The app follows a **Model-View-Controller (MVC)** architecture to separate concerns and promote an organised code structure.
